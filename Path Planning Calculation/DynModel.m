@@ -1,0 +1,59 @@
+
+dynamics.matrices.dGc1dqa = dynamics.fun.dGcoxadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos1.epsilon,dynamics.angles.theta1)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc2dqa = dynamics.fun.dGcoxadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos2.epsilon,dynamics.angles.theta2)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc3dqa = dynamics.fun.dGcoxadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos3.epsilon,dynamics.angles.theta3)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc4dqa = dynamics.fun.dGcoxadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos4.epsilon,dynamics.angles.theta4)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc5dqa = dynamics.fun.dGcoxadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos5.epsilon,dynamics.angles.theta5)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc6dqa = dynamics.fun.dGcoxadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos6.epsilon,dynamics.angles.theta6)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+
+dynamics.matrices.dGc1dqd = dynamics.fun.dGcoxadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos1.epsilon,dynamics.angles.theta1,dim.posits.pos1.x,dim.posits.pos1.y,dim.posits.pos1.z)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc2dqd = dynamics.fun.dGcoxadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos2.epsilon,dynamics.angles.theta2,dim.posits.pos2.x,dim.posits.pos2.y,dim.posits.pos2.z)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc3dqd = dynamics.fun.dGcoxadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos3.epsilon,dynamics.angles.theta3,dim.posits.pos3.x,dim.posits.pos3.y,dim.posits.pos3.z)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc4dqd = dynamics.fun.dGcoxadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos4.epsilon,dynamics.angles.theta4,dim.posits.pos4.x,dim.posits.pos4.y,dim.posits.pos4.z)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc5dqd = dynamics.fun.dGcoxadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos5.epsilon,dynamics.angles.theta5,dim.posits.pos5.x,dim.posits.pos5.y,dim.posits.pos5.z)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+dynamics.matrices.dGc6dqd = dynamics.fun.dGcoxadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos6.epsilon,dynamics.angles.theta6,dim.posits.pos6.x,dim.posits.pos6.y,dim.posits.pos6.z)*dim.inertia.m_coxa*[dim.inertia.xg_coxa dim.inertia.yg_coxa dim.inertia.zg_coxa 1]';
+
+dynamics.matrices.dGf1dqa = dynamics.fun.dGfemurdqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos1.epsilon,dim.lc,dynamics.angles.phi1,dynamics.angles.theta1)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf2dqa = dynamics.fun.dGfemurdqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos2.epsilon,dim.lc,dynamics.angles.phi2,dynamics.angles.theta2)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf3dqa = dynamics.fun.dGfemurdqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos3.epsilon,dim.lc,dynamics.angles.phi3,dynamics.angles.theta3)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf4dqa = dynamics.fun.dGfemurdqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos4.epsilon,dim.lc,dynamics.angles.phi4,dynamics.angles.theta4)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf5dqa = dynamics.fun.dGfemurdqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos5.epsilon,dim.lc,dynamics.angles.phi5,dynamics.angles.theta5)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf6dqa = dynamics.fun.dGfemurdqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos6.epsilon,dim.lc,dynamics.angles.phi6,dynamics.angles.theta6)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+
+dynamics.matrices.dGf1dqd = dynamics.fun.dGfemurdqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos1.epsilon,dim.lc,dynamics.angles.phi1,dynamics.angles.theta1,dim.posits.pos1.x,dim.posits.pos1.y,dim.posits.pos1.z)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf2dqd = dynamics.fun.dGfemurdqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos2.epsilon,dim.lc,dynamics.angles.phi2,dynamics.angles.theta2,dim.posits.pos2.x,dim.posits.pos2.y,dim.posits.pos2.z)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf3dqd = dynamics.fun.dGfemurdqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos3.epsilon,dim.lc,dynamics.angles.phi3,dynamics.angles.theta3,dim.posits.pos3.x,dim.posits.pos3.y,dim.posits.pos3.z)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf4dqd = dynamics.fun.dGfemurdqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos4.epsilon,dim.lc,dynamics.angles.phi4,dynamics.angles.theta4,dim.posits.pos4.x,dim.posits.pos4.y,dim.posits.pos4.z)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf5dqd = dynamics.fun.dGfemurdqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos5.epsilon,dim.lc,dynamics.angles.phi5,dynamics.angles.theta5,dim.posits.pos5.x,dim.posits.pos5.y,dim.posits.pos5.z)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+dynamics.matrices.dGf6dqd = dynamics.fun.dGfemurdqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos6.epsilon,dim.lc,dynamics.angles.phi6,dynamics.angles.theta6,dim.posits.pos6.x,dim.posits.pos6.y,dim.posits.pos6.z)*dim.inertia.m_femur*[dim.inertia.xg_femur dim.inertia.yg_femur dim.inertia.zg_femur 1]';
+
+dynamics.matrices.dGt1dqa = dynamics.fun.dGtibiadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos1.epsilon,dim.lc,dim.lf,dynamics.angles.phi1,dynamics.angles.psi1,dynamics.angles.theta1)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt2dqa = dynamics.fun.dGtibiadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos2.epsilon,dim.lc,dim.lf,dynamics.angles.phi2,dynamics.angles.psi2,dynamics.angles.theta2)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt3dqa = dynamics.fun.dGtibiadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos3.epsilon,dim.lc,dim.lf,dynamics.angles.phi3,dynamics.angles.psi3,dynamics.angles.theta3)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt4dqa = dynamics.fun.dGtibiadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos4.epsilon,dim.lc,dim.lf,dynamics.angles.phi4,dynamics.angles.psi4,dynamics.angles.theta4)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt5dqa = dynamics.fun.dGtibiadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos5.epsilon,dim.lc,dim.lf,dynamics.angles.phi5,dynamics.angles.psi5,dynamics.angles.theta5)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt6dqa = dynamics.fun.dGtibiadqa(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos6.epsilon,dim.lc,dim.lf,dynamics.angles.phi6,dynamics.angles.psi6,dynamics.angles.theta6)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+
+dynamics.matrices.dGt1dqd = dynamics.fun.dGtibiadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos1.epsilon,dim.lc,dim.lf,dynamics.angles.phi1,dynamics.angles.psi1,dynamics.angles.theta1,dim.posits.pos1.x,dim.posits.pos1.y,dim.posits.pos1.z)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt2dqd = dynamics.fun.dGtibiadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos2.epsilon,dim.lc,dim.lf,dynamics.angles.phi2,dynamics.angles.psi2,dynamics.angles.theta2,dim.posits.pos2.x,dim.posits.pos2.y,dim.posits.pos2.z)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt3dqd = dynamics.fun.dGtibiadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos3.epsilon,dim.lc,dim.lf,dynamics.angles.phi3,dynamics.angles.psi3,dynamics.angles.theta3,dim.posits.pos3.x,dim.posits.pos3.y,dim.posits.pos3.z)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt4dqd = dynamics.fun.dGtibiadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos4.epsilon,dim.lc,dim.lf,dynamics.angles.phi4,dynamics.angles.psi4,dynamics.angles.theta4,dim.posits.pos4.x,dim.posits.pos4.y,dim.posits.pos4.z)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt5dqd = dynamics.fun.dGtibiadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos5.epsilon,dim.lc,dim.lf,dynamics.angles.phi5,dynamics.angles.psi5,dynamics.angles.theta5,dim.posits.pos5.x,dim.posits.pos5.y,dim.posits.pos5.z)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+dynamics.matrices.dGt6dqd = dynamics.fun.dGtibiadqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY,dim.posits.pos6.epsilon,dim.lc,dim.lf,dynamics.angles.phi6,dynamics.angles.psi6,dynamics.angles.theta6,dim.posits.pos6.x,dim.posits.pos6.y,dim.posits.pos6.z)*dim.inertia.m_tibia*[dim.inertia.xg_tibia dim.inertia.yg_tibia dim.inertia.zg_tibia 1]';
+
+dynamics.matrices.dGpdqd = dynamics.fun.dGplatdqd(dynamics.body.bodyRotX,dynamics.body.bodyRotY)*dim.inertia.m_platform*[dim.inertia.xg_platform dim.inertia.yg_platform dim.inertia.zg_platform 1]';
+
+dynamics.matrices.dGcdqd = dynamics.matrices.dGc1dqd + dynamics.matrices.dGc2dqd + dynamics.matrices.dGc3dqd + dynamics.matrices.dGc4dqd + dynamics.matrices.dGc5dqd + dynamics.matrices.dGc6dqd;
+dynamics.matrices.dGfdqd = dynamics.matrices.dGf1dqd + dynamics.matrices.dGf2dqd + dynamics.matrices.dGf3dqd + dynamics.matrices.dGf4dqd + dynamics.matrices.dGf5dqd + dynamics.matrices.dGf6dqd;
+dynamics.matrices.dGtdqd = dynamics.matrices.dGt1dqd + dynamics.matrices.dGt2dqd + dynamics.matrices.dGt3dqd + dynamics.matrices.dGt4dqd + dynamics.matrices.dGt5dqd + dynamics.matrices.dGt6dqd;
+
+%%
+
+dynamics.matrices.dGdqa = [dynamics.matrices.dGc1dqa + dynamics.matrices.dGf1dqa + dynamics.matrices.dGt1dqa ;
+    dynamics.matrices.dGc2dqa + dynamics.matrices.dGf2dqa + dynamics.matrices.dGt2dqa ;
+    dynamics.matrices.dGc3dqa + dynamics.matrices.dGf3dqa + dynamics.matrices.dGt3dqa ;
+    dynamics.matrices.dGc4dqa + dynamics.matrices.dGf4dqa + dynamics.matrices.dGt4dqa ;
+    dynamics.matrices.dGc5dqa + dynamics.matrices.dGf5dqa + dynamics.matrices.dGt5dqa ;
+    dynamics.matrices.dGc6dqa + dynamics.matrices.dGf6dqa + dynamics.matrices.dGt6dqa];
+
+dynamics.matrices.dGdqd = dynamics.matrices.dGcdqd + dynamics.matrices.dGfdqd + dynamics.matrices.dGtdqd + dynamics.matrices.dGpdqd;
